@@ -1,7 +1,8 @@
-# Kvasir-SigLIP Live Demo Add-on
+# Kvasir-SEG polyp segmentation
 
-This package adds a complete Gradio application to the existing project:
-https://github.com/sahibnoorsingh009/Kvasir-SigLIP-Segmentation
+Polyp segmentation on Kvasir-SEG. The repo trains and compares ResUNet and SigLIP2 masks, and ships a Gradio demo: upload an endoscopy image, optional ground-truth mask, overlays, and Dice / IoU when a mask is available.
+
+Research demonstration only. Not validated for clinical use.
 
 ## Features
 - Upload a custom endoscopy image
